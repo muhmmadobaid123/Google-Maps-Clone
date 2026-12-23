@@ -1,0 +1,52 @@
+.gm-recents-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-bottom: 1px solid var(--gm-border-light);
+}
+
+.gm-recents-tab {
+  padding: 11px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--gm-text-secondary);
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.gm-recents-tab:hover {
+  color: var(--gm-text-primary);
+  background: var(--gm-bg-subtle);
+}
+
+.gm-recents-tab--active {
+  color: var(--gm-blue);
+  border-bottom-color: var(--gm-blue);
+}
+
+.gm-recents-toolbar {
+  display: flex;
+  justify-content: flex-end;
+  padding: 8px 16px;
+  border-bottom: 1px solid var(--gm-border-light);
+  background: var(--gm-bg-subtle);
+}
+
+.gm-recents-clear-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--gm-red);
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.gm-recents-clear-btn:hover {
+  background: #fce8e6;
+}
+
+.gm-place-card__pin--clock {
+  background: var(--gm-bg-hover);
+  color: var(--gm-text-secondary);
+}

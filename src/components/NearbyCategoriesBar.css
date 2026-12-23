@@ -1,0 +1,48 @@
+.gm-categories-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 6px 4px 10px;
+  scrollbar-width: none;
+  pointer-events: auto;
+}
+
+.gm-categories-bar::-webkit-scrollbar {
+  display: none;
+}
+
+.gm-category-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 34px;
+  padding: 0 14px;
+  border-radius: 18px;
+  background: var(--gm-bg-white);
+  color: var(--gm-text-primary);
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  box-shadow: var(--gm-shadow-sm);
+  transition: background-color 0.15s, transform 0.1s, box-shadow 0.15s;
+  flex-shrink: 0;
+}
+
+.gm-category-pill:hover {
+  background: var(--gm-bg-hover);
+  box-shadow: var(--gm-shadow-md);
+}
+
+.gm-category-pill:active {
+  transform: scale(0.97);
+}
+
+.gm-category-pill--active {
+  background: var(--gm-blue);
+  color: #ffffff;
+}
+
+.gm-category-pill--active:hover {
+  background: var(--gm-blue-hover);
+}

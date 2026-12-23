@@ -1,0 +1,128 @@
+.gm-measure-banner {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: var(--z-floating-bar);
+  width: min(92vw, 390px);
+  background: var(--gm-bg-white);
+  border-radius: 12px;
+  box-shadow: var(--gm-shadow-lg);
+  padding: 14px 16px;
+  border: 1px solid var(--gm-border-light);
+  animation: gmSlideUp 0.2s ease-out;
+}
+
+.gm-measure-banner__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.gm-measure-banner__title-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.gm-measure-banner__icon {
+  color: var(--gm-blue);
+}
+
+.gm-measure-banner__title {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--gm-text-primary);
+}
+
+.gm-measure-banner__close {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--gm-text-secondary);
+}
+
+.gm-measure-banner__close:hover {
+  background: var(--gm-bg-hover);
+  color: var(--gm-text-primary);
+}
+
+.gm-measure-banner__hint {
+  margin: 6px 0 10px;
+  font-size: 12px;
+  color: var(--gm-text-secondary);
+}
+
+.gm-measure-banner__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 8px;
+  border-top: 1px solid var(--gm-border-light);
+}
+
+.gm-measure-banner__stats {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.gm-measure-banner__label {
+  font-size: 12px;
+  color: var(--gm-text-secondary);
+}
+
+.gm-measure-banner__value {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--gm-text-primary);
+}
+
+.gm-measure-banner__miles {
+  font-size: 12px;
+  color: var(--gm-text-muted);
+}
+
+.gm-measure-banner__actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.gm-measure-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--gm-blue);
+  background: var(--gm-blue-light);
+}
+
+.gm-measure-action:hover:not(:disabled) {
+  background: #d2e3fc;
+}
+
+@keyframes gmSlideUp {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 16px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+@media (max-width: 768px) {
+  .gm-measure-banner {
+    bottom: 84px;
+  }
+}

@@ -1,0 +1,126 @@
+/* Custom Leaflet Overrides for Google Maps Look & Feel */
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  font-family: var(--gm-font-sans);
+  background-color: #e5e3df;
+  outline: none;
+}
+
+/* Clean Google-style popups */
+.leaflet-popup-content-wrapper {
+  border-radius: 12px;
+  padding: 0;
+  box-shadow: var(--gm-shadow-lg);
+  overflow: hidden;
+}
+
+.leaflet-popup-content {
+  margin: 0;
+  min-width: 220px;
+  max-width: 280px;
+}
+
+.leaflet-popup-tip {
+  box-shadow: var(--gm-shadow-sm);
+}
+
+.leaflet-popup-close-button {
+  top: 8px !important;
+  right: 8px !important;
+  width: 24px !important;
+  height: 24px !important;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9) !important;
+  color: var(--gm-text-secondary) !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px !important;
+  line-height: 1 !important;
+}
+
+.leaflet-popup-close-button:hover {
+  background: var(--gm-bg-hover) !important;
+  color: var(--gm-text-primary) !important;
+}
+
+/* Attribution bar tucked unobtrusively at bottom right */
+.leaflet-control-attribution {
+  background: rgba(255, 255, 255, 0.85) !important;
+  backdrop-filter: blur(4px);
+  font-size: 11px !important;
+  color: var(--gm-text-secondary) !important;
+  padding: 2px 8px !important;
+  border-top-left-radius: 6px;
+}
+
+.leaflet-control-scale-line {
+  background: rgba(255, 255, 255, 0.86) !important;
+  border: 1px solid #5f6368 !important;
+  border-top: none !important;
+  color: var(--gm-text-primary) !important;
+  font-size: 11px !important;
+  font-weight: 500;
+  padding: 1px 6px !important;
+  margin-bottom: 10px !important;
+}
+
+/* Custom DivIcon marker reset */
+.gm-custom-div-icon {
+  background: transparent;
+  border: none;
+}
+
+/* Pulsing current location blue dot */
+.gm-user-location-wrapper {
+  position: relative;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gm-user-location-pulse {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(26, 115, 232, 0.25);
+  animation: gmPulse 2s ease-out infinite;
+}
+
+.gm-user-location-dot {
+  position: relative;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #1a73e8;
+  border: 2.5px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+}
+
+@keyframes gmPulse {
+  0% {
+    transform: scale(0.7);
+    opacity: 0.9;
+  }
+  70% {
+    transform: scale(1.7);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.7);
+    opacity: 0;
+  }
+}
+
+/* Crosshair cursor when measuring distance */
+.gm-measuring-cursor {
+  cursor: crosshair !important;
+}
+
+.gm-measuring-cursor .leaflet-interactive {
+  cursor: crosshair !important;
+}

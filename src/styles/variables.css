@@ -1,0 +1,48 @@
+:root {
+  /* Google Maps Palette */
+  --gm-blue: #1a73e8;
+  --gm-blue-hover: #1557b0;
+  --gm-blue-light: #e8f0fe;
+  --gm-red: #ea4335;
+  --gm-green: #188038;
+  --gm-green-light: #e6f4ea;
+  --gm-yellow: #fbbc04;
+  --gm-orange: #e37400;
+
+  /* Neutrals */
+  --gm-bg-white: #ffffff;
+  --gm-bg-subtle: #f8f9fa;
+  --gm-bg-hover: #f1f3f4;
+  --gm-bg-active: #e8eaed;
+  --gm-border: #dadce0;
+  --gm-border-light: #e8eaed;
+
+  /* Typography */
+  --gm-text-primary: #202124;
+  --gm-text-secondary: #5f6368;
+  --gm-text-muted: #70757a;
+  --gm-font-sans: 'Roboto', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+
+  /* Elevations */
+  --gm-shadow-sm: 0 1px 2px rgba(60, 64, 67, 0.2), 0 1px 3px 1px rgba(60, 64, 67, 0.12);
+  --gm-shadow-md: 0 2px 6px rgba(60, 64, 67, 0.28), 0 1px 2px rgba(60, 64, 67, 0.18);
+  --gm-shadow-lg: 0 4px 16px rgba(60, 64, 67, 0.24), 0 2px 6px rgba(60, 64, 67, 0.12);
+
+  /* Layout dimensions */
+  --rail-width: 72px;
+  --sidebar-width: 408px;
+  --searchbar-height: 48px;
+  --radius-pill: 24px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+
+  /* Z-index stack */
+  --z-map: 1;
+  --z-map-controls: 500;
+  --z-floating-bar: 700;
+  --z-sidebar: 800;
+  --z-search-overlay: 900;
+  --z-drawer: 1000;
+  --z-modal: 1100;
+  --z-toast: 1200;
+}

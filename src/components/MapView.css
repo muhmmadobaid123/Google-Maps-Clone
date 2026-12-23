@@ -1,0 +1,40 @@
+.gm-map-view {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  z-index: var(--z-map);
+}
+
+.gm-leaflet-root {
+  width: 100%;
+  height: 100%;
+}
+
+.gm-coord-pill {
+  position: fixed;
+  right: 72px;
+  bottom: 30px;
+  z-index: var(--z-map-controls);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(4px);
+  box-shadow: var(--gm-shadow-sm);
+  font-size: 11px;
+  font-family: monospace;
+  color: var(--gm-text-secondary);
+  pointer-events: none;
+}
+
+.gm-coord-pill__sep {
+  color: var(--gm-border);
+}
+
+@media (max-width: 768px) {
+  .gm-coord-pill {
+    display: none;
+  }
+}

@@ -1,0 +1,142 @@
+.gm-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(32, 33, 36, 0.45);
+  z-index: var(--z-modal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  animation: gmFadeIn 0.18s ease-out;
+}
+
+.gm-share-modal {
+  width: 100%;
+  max-width: 440px;
+  background: var(--gm-bg-white);
+  border-radius: 16px;
+  box-shadow: var(--gm-shadow-lg);
+  overflow: hidden;
+  animation: gmScaleIn 0.18s ease-out;
+}
+
+.gm-share-modal__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 20px 20px 12px;
+  border-bottom: 1px solid var(--gm-border-light);
+}
+
+.gm-share-modal__title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--gm-text-primary);
+}
+
+.gm-share-modal__place {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: var(--gm-text-secondary);
+}
+
+.gm-share-modal__body {
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.gm-share-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.gm-share-field__label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--gm-text-secondary);
+}
+
+.gm-share-field__row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.gm-share-field__input {
+  flex: 1;
+  min-width: 0;
+  padding: 9px 12px;
+  border: 1px solid var(--gm-border);
+  border-radius: 8px;
+  font-size: 13px;
+  color: var(--gm-text-primary);
+  background: var(--gm-bg-subtle);
+  outline: none;
+}
+
+.gm-share-copy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 14px;
+  border-radius: 8px;
+  background: var(--gm-blue-light);
+  color: var(--gm-blue);
+  font-size: 13px;
+  font-weight: 500;
+  transition: background-color 0.15s;
+}
+
+.gm-share-copy-btn:hover {
+  background: #d2e3fc;
+}
+
+.gm-share-modal__footer {
+  padding: 12px 20px 18px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.gm-primary-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--gm-blue);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 10px 18px;
+  border-radius: 20px;
+  transition: background-color 0.15s;
+}
+
+.gm-primary-pill-btn:hover {
+  background: var(--gm-blue-hover);
+}
+
+@keyframes gmFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes gmScaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
